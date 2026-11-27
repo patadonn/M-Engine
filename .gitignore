@@ -11,6 +11,8 @@ out/
 *.dylib
 *.exe
 *.out
+*.in
+*.cmake
 
 CMakeCache.txt
 CMakeFiles/
